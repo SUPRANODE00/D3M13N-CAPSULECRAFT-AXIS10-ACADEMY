@@ -65,6 +65,18 @@ pre{background:#05080f;border:1px solid var(--line);border-radius:12px;padding:1
 <div class="card"><p>Deliver a prototype demonstrating simulated mobilization-event awareness, independent threat verification, compartment inventory monitoring, telemetry interruption detection, redundant communications, evidence preservation, and human authorization workflows.</p>
 <p><b>Passing standard:</b> operational reliability, privacy protection, legal compliance, documented human oversight.</p></div>
 
+<h2>AXIS-11 · ZENITH-AXIS Origin Intelligence</h2>
+<div class="card"><p><b>Node Origin Intelligence Engine v1.0</b> — discover, illuminate, attribute, and defensively contain suspicious network activity through <b>authorized infrastructure only</b>. Four integrated sources: host-router APIs · RF/BLE scanning · consent-based GPS/geospatial · distributed node discovery. Connects AXIS-04, 05, 06, 07, and 10.</p>
+<p>Toggle corroborating sources for a simulated node and watch attribution confidence:</p>
+<div role="group" aria-label="ZENITH-AXIS sources">
+<button onclick="zen('host_router',this)">Host-router</button>
+<button onclick="zen('rf_ble',this)">RF/BLE</button>
+<button onclick="zen('gps_geospatial',this)">GPS/geospatial (consent)</button>
+<button onclick="zen('distributed_node',this)">Distributed node</button>
+</div>
+<pre id="zenlog" aria-live="polite"></pre>
+<p class="sub">Safeguards: no router hijacking, no third-party attacks, no deanonymizing private individuals without legal authority, no disrupting unrelated communications. <b>An IP address alone is never proof of a person's identity.</b> <a href="https://github.com/SUPRANODE00/D3M13N-CAPSULECRAFT-AXIS10-ACADEMY/blob/main/docs/axis-11-zenith-axis.md">Full AXIS-11 module</a></p></div>
+
 <h2>Sponsor &amp; recognition</h2>
 <div class="card"><p>Sponsors and institutional collaborators are invited to support open, rights-respecting public-safety developer education created by <strong>Erik Ivan Rivera, DBA D3M13N 𖤐 CAPSULECRAFT</strong>. Recognition: named credit here and in the repository (only after written sponsor confirmation), attribution on supported materials, early module review, and institutional pilot collaboration.</p>
 <p><a href="https://github.com/SUPRANODE00/D3M13N-CAPSULECRAFT-AXIS10-ACADEMY/blob/main/SPONSOR.md">Read the sponsor prospectus</a> · <a href="https://github.com/SUPRANODE00/D3M13N-CAPSULECRAFT-AXIS10-ACADEMY/issues/new?template=sponsor-inquiry.md">Open a sponsor inquiry</a> · <a href="https://github.com/SUPRANODE00/D3M13N-CAPSULECRAFT-AXIS10-ACADEMY">Repository &amp; package</a></p>
@@ -87,4 +99,8 @@ async function authorize(){if(stopped)return;await log({event:"HUMAN_REVIEW_AUTH
 async function stopAll(){if(stopped)return;stopped=true;setStatus("STOPPED",false);
  await log({event:"STOP_ISSUED",effect:"supervised autonomy revoked",external_actions_enabled:false,data_state:"SIMULATED",ts:new Date().toISOString()});}
 ev('TELEMETRY_OK','NOMINAL',true);
+const zenSrc={};function zen(k,btn){zenSrc[k]=!zenSrc[k];btn.style.borderColor=zenSrc[k]?'var(--grn)':'var(--cyan)';
+ const present=Object.keys(zenSrc).filter(x=>zenSrc[x]);const conf=present.length/4;
+ const verdict=present.length<=1?'INSUFFICIENT — single-source (e.g. IP alone) is not identity':present.length===2?'LOW — corroborate further':present.length===3?'MODERATE — human review required':'HIGH — four-source corroboration; human authorization still required';
+ document.getElementById('zenlog').textContent=JSON.stringify({node:'SELF-4179 (simulated)',sources_present:present,attribution_confidence:conf,verdict,identity_proven:false,human_review_required:true,external_actions_enabled:false,data_state:'SIMULATED'},null,2);}
 </script></body></html>

@@ -62,6 +62,10 @@ Example telemetry record (simulated):
 }
 ```
 
+## AXIS-11 — ZENITH-AXIS Origin Intelligence & Router Attribution
+
+New division: four-source discovery (host-router APIs, RF/BLE scanning, consent-based GPS/geospatial mapping, distributed node discovery) integrated into one origin-illumination architecture — authorized infrastructure only, human-supervised defensive response, and **an IP address alone is never proof of a person's identity**. Full module: [docs/axis-11-zenith-axis.md](docs/axis-11-zenith-axis.md); confidence model in `src/axis10_academy/zenith.py`; simulated console on the portal.
+
 ## Sponsor & recognition
 
 Sponsors and institutional collaborators are invited to support open, rights-respecting public-safety developer education. See [SPONSOR.md](SPONSOR.md) and open a GitHub issue using the sponsor template. Recognition is attributed to Erik Ivan Rivera, DBA D3M13N 𖤐 CAPSULECRAFT. No sponsor endorsement is claimed unless a sponsor confirms it in writing.
