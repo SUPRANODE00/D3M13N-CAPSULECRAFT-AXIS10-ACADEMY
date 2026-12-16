@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "axis10-academy"
+version = "0.1.0"
+description = "D3M13N CAPSULECRAFT AXIS-10 Law Enforcement Developer Academy reference package (simulated training)"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Erik Ivan Rivera, DBA D3M13N CAPSULECRAFT", email = "EIRivera@student.fullsail.edu" }]
+requires-python = ">=3.9"
+keywords = ["public-safety", "telemetry", "training", "capsulecraft", "axis-10"]
+
+[project.urls]
+Homepage = "https://supranode00.github.io/D3M13N-CAPSULECRAFT-AXIS10-ACADEMY/"
+Repository = "https://github.com/SUPRANODE00/D3M13N-CAPSULECRAFT-AXIS10-ACADEMY"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+packages = ["axis10_academy"]

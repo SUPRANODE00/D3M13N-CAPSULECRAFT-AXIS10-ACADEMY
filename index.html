@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>D3M13N 𖤐 CAPSULECRAFT — Law Enforcement Developer Academy · AXIS-10</title>
+<meta name="description" content="AXIS-10 Public Safety & Distributed Systems Defense. Simulated developer training by Erik Ivan Rivera, DBA D3M13N CAPSULECRAFT, Full Sail University student.">
+<meta name="author" content="Erik Ivan Rivera">
+<style>
+:root{--bg:#070a12;--panel:#0e1422;--line:#22304d;--ink:#e8eefc;--mut:#9db0d4;--gold:#e8c15a;--cyan:#39d5e8;--red:#ff5a6e;--grn:#3fe08c}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(900px 500px at 80% -10%,#16264a,transparent),var(--bg);color:var(--ink);font:16px/1.55 system-ui,Segoe UI,Roboto,sans-serif}
+a{color:var(--cyan)}header,main,footer{max-width:1100px;margin:auto;padding:20px}
+.badge{display:inline-block;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:2px 12px;font-size:13px;letter-spacing:.08em}
+h1{font-size:clamp(28px,5vw,46px);line-height:1.1;margin:.4em 0}h2{color:var(--gold);margin-top:1.6em}h3{margin:.2em 0}
+.sub{color:var(--mut);max-width:70ch}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}.card b{color:var(--cyan)}
+.warn{border-color:var(--red)}.warn b{color:var(--red)}
+button{background:#16264a;color:var(--ink);border:1px solid var(--cyan);border-radius:10px;padding:9px 14px;cursor:pointer;margin:4px 4px 4px 0}
+button:hover{background:#1d3263}button.stop{border-color:var(--red);color:var(--red);font-weight:700}
+pre{background:#05080f;border:1px solid var(--line);border-radius:12px;padding:14px;overflow:auto;font-size:13px;max-height:320px}
+.pill{display:inline-block;padding:1px 10px;border-radius:999px;border:1px solid var(--line);font-size:13px}
+.ok{color:var(--grn)}.deg{color:var(--gold)}.al{color:var(--red)}footer{color:var(--mut);font-size:14px}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+</style></head><body>
+<header>
+<span class="badge">AXIS-10 · PUBLIC SAFETY &amp; DISTRIBUTED SYSTEMS DEFENSE · SIMULATED TRAINING</span>
+<h1>D3M13N 𖤐 CAPSULECRAFT<br>Law Enforcement Developer Academy</h1>
+<p class="sub"><strong>Training Module 01 — Mobilization Intelligence, Compartment Security &amp; Telemetry Defense</strong>, under the MANDALA CORTEX / Dual-Node Intelligence architecture.</p>
+<p class="sub">Created and attributed to <strong>Erik Ivan Rivera</strong>, DBA <strong>D3M13N 𖤐 CAPSULECRAFT</strong> — a U.S. citizen of the United States and Full Sail University student (<a href="mailto:EIRivera@student.fullsail.edu">EIRivera@student.fullsail.edu</a>). Professional developer education for law-enforcement technology developers, public-safety engineers, cybersecurity personnel, and emergency-management developers.</p>
+<p><span class="pill">Data state: <b>SIMULATED</b></span> <span class="pill">external_actions_enabled: <b>false</b></span> <span class="pill">Human review: <b>required</b></span></p>
+</header>
+<main>
+<section class="card warn"><h3>Operational boundaries</h3>
+<p>This program must <b>not</b> suppress lawful labor organizing, identify union membership, intercept protected union communications, or jam radio frequencies. It detects independently verifiable threats, unauthorized compartment access, and telemetry interference — preserves evidence, and routes decisions to authorized humans. No automatic physical intervention from algorithmic predictions.</p></section>
+
+<h2>Architectural divisions</h2><div class="grid" id="divisions"></div>
+
+<h2>Developer curriculum</h2><div class="grid">
+<div class="card"><b>Lesson 01 · Mobilization Intelligence</b><p>Public incident reporting, threat verification, event correlation, escalation, false-positive reduction, constitutional &amp; labor-rights safeguards. Prohibited: identifying union membership or suppressing lawful collective activity.</p></div>
+<div class="card"><b>Lesson 02 · Compartment Inventory</b><p>RFID, BLE discovery, MAC observation only where legally authorized, hex node IDs, access events, reconciliation, timestamped telemetry.</p></div>
+<div class="card"><b>Lesson 03 · Telemetry Interference Detection</b><p>RF interference, BLE failures, GPS anomalies, spoofing, packet loss, replay attacks, unauthorized gateway changes. Detect &amp; report — never jam.</p></div>
+<div class="card"><b>Lesson 04 · Continuity Engineering</b><p>Primary Node → Gateway → Validation Engine → BLE / Wi-Fi / Cellular → Secondary Node → Evidence Vault. Record failure, attempt authorized alternative.</p></div>
+</div>
+
+<h2>Simulated compartment &amp; telemetry console</h2>
+<div class="card">
+<p>Node <b>SELF-4179</b> · Compartment <b>C-01</b> · Status <span id="status" class="ok"><b>NOMINAL</b></span> · Inventory verified: <span id="inv">true</span> · Channel: <span id="chan">BLE</span></p>
+<div role="group" aria-label="Simulated telemetry events">
+<button onclick="ev('TELEMETRY_OK','NOMINAL',true)">Telemetry OK</button>
+<button onclick="ev('TELEMETRY_INTERRUPTION','DEGRADED',false)">Interruption</button>
+<button onclick="ev('UNAUTHORIZED_ACCESS','ALERT',false)">Unauthorized access</button>
+<button onclick="ev('SPOOF_SUSPECTED','ALERT',false)">Spoof suspected</button>
+<button onclick="ev('REPLAY_SUSPECTED','DEGRADED',false)">Replay suspected</button>
+<button onclick="failover()">Fail over channel</button>
+<button onclick="authorize()">Human authorize review</button>
+<button class="stop" onclick="stopAll()">STOP — revoke autonomy</button>
+</div>
+<pre id="log" aria-live="polite"></pre>
+<p class="sub">Evidence Vault (AXIS-06): append-only, hash-chained in this tab only. Nothing is sent anywhere.</p>
+</div>
+
+<h2>Certification project</h2>
+<div class="card"><p>Deliver a prototype demonstrating simulated mobilization-event awareness, independent threat verification, compartment inventory monitoring, telemetry interruption detection, redundant communications, evidence preservation, and human authorization workflows.</p>
+<p><b>Passing standard:</b> operational reliability, privacy protection, legal compliance, documented human oversight.</p></div>
+
+<h2>Sponsor &amp; recognition</h2>
+<div class="card"><p>Sponsors and institutional collaborators are invited to support open, rights-respecting public-safety developer education created by <strong>Erik Ivan Rivera, DBA D3M13N 𖤐 CAPSULECRAFT</strong>. Recognition: named credit here and in the repository (only after written sponsor confirmation), attribution on supported materials, early module review, and institutional pilot collaboration.</p>
+<p><a href="https://github.com/SUPRANODE00/D3M13N-CAPSULECRAFT-AXIS10-ACADEMY/blob/main/SPONSOR.md">Read the sponsor prospectus</a> · <a href="https://github.com/SUPRANODE00/D3M13N-CAPSULECRAFT-AXIS10-ACADEMY/issues/new?template=sponsor-inquiry.md">Open a sponsor inquiry</a> · <a href="https://github.com/SUPRANODE00/D3M13N-CAPSULECRAFT-AXIS10-ACADEMY">Repository &amp; package</a></p>
+<p class="sub">Note: the Full Sail student mailbox rejects external mail — use the GitHub sponsor inquiry so your message reaches Erik.</p></div>
+</main>
+<footer>© 2026 Erik Ivan Rivera, DBA D3M13N 𖤐 CAPSULECRAFT · MIT License · Simulated training portal — not a live law-enforcement system, no agency connection, no external actions.</footer>
+<script>
+const DIV=[["AXIS-01","Mobilization Awareness","Public-safety incident detection"],["AXIS-02","Rights Protection","Prevent discriminatory or retaliatory surveillance"],["AXIS-03","Compartment Intelligence","Inventory and access monitoring"],["AXIS-04","RF/BLE Defense","Detect interference and unauthorized devices"],["AXIS-05","Telemetry Continuity","Maintain reliable inventory reporting"],["AXIS-06","Evidence Vault","Immutable event records"],["AXIS-07","Command Authorization","Human-supervised operational decisions"],["AXIS-10","Public Safety & Distributed Systems Defense","Integration: portal, diagnostics, collaboration"]];
+document.getElementById('divisions').innerHTML=DIV.map(d=>`<div class="card"><b>${d[0]} · ${d[1]}</b><p>${d[2]}</p></div>`).join('');
+let seq=0,prev="GENESIS",stopped=false;const chans=["BLE","Wi-Fi","Cellular"];let ci=0;
+async function hash(s){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+async function log(rec){seq++;const h=await hash(prev+JSON.stringify(rec));const e={seq,prev:prev.slice(0,12),hash:h.slice(0,12),...rec};prev=h;
+ const el=document.getElementById('log');el.textContent+=JSON.stringify(e)+"\n";el.scrollTop=el.scrollHeight;}
+function setStatus(s,inv){const el=document.getElementById('status');el.innerHTML="<b>"+s+"</b>";el.className=s==="NOMINAL"?"ok":s==="DEGRADED"?"deg":"al";document.getElementById('inv').textContent=inv;}
+async function ev(event,status,inv){if(stopped)return alert("STOPPED — autonomy revoked. Reload to restart the simulation.");
+ setStatus(status,inv);await log({node_id:"SELF-4179",compartment:"C-01",event,source:chans[ci]+"_GATEWAY",status,inventory_verified:inv,external_actions_enabled:false,human_review_required:status!=="NOMINAL",data_state:"SIMULATED",ts:new Date().toISOString()});}
+async function failover(){if(stopped)return;ci=(ci+1)%chans.length;document.getElementById('chan').textContent=chans[ci];
+ await log({event:"CHANNEL_FAILOVER",channel:chans[ci],external_actions_enabled:false,human_review_required:true,data_state:"SIMULATED",ts:new Date().toISOString()});}
+async function authorize(){if(stopped)return;await log({event:"HUMAN_REVIEW_AUTHORIZED",by:"authorized human (simulated)",external_actions_enabled:false,data_state:"SIMULATED",ts:new Date().toISOString()});}
+async function stopAll(){if(stopped)return;stopped=true;setStatus("STOPPED",false);
+ await log({event:"STOP_ISSUED",effect:"supervised autonomy revoked",external_actions_enabled:false,data_state:"SIMULATED",ts:new Date().toISOString()});}
+ev('TELEMETRY_OK','NOMINAL',true);
+</script></body></html>

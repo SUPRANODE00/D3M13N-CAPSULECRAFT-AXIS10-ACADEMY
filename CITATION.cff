@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this training module, please cite it as below."
+title: "D3M13N CAPSULECRAFT Law Enforcement Developer Academy — AXIS-10 Training Module 01"
+type: software
+authors:
+  - family-names: "Rivera"
+    given-names: "Erik Ivan"
+    affiliation: "DBA D3M13N CAPSULECRAFT; Full Sail University student"
+    email: "EIRivera@student.fullsail.edu"
+version: 0.1.0
+date-released: 2026-12-15
+license: MIT
+repository-code: "https://github.com/SUPRANODE00/D3M13N-CAPSULECRAFT-AXIS10-ACADEMY"
+abstract: "Simulated law-enforcement developer training: mobilization intelligence with rights protection, compartment security, and telemetry defense under the MANDALA CORTEX / Dual-Node architecture."
+keywords: [public-safety, developer-training, telemetry, compartment-security, rights-protection, capsulecraft, axis-10]
