@@ -1,3 +1,5 @@
+![D3M13N CAPSULECRAFT Law Enforcement Developer Academy — Training Module 01: Mobilization Intelligence, Compartment Security & Telemetry Defense. Mandala Cortex Dual-Node Intelligence, AXIS-01 through AXIS-10. Detect · Verify · Protect · Respond. Lawful rights respected, no unlawful targeting.](assets/axis10-academy-hero.jpg)
+
 # D3M13N 𖤐 CAPSULECRAFT — Law Enforcement Developer Academy
 
 ## AXIS-10 · Public Safety & Distributed Systems Defense
