@@ -14,3 +14,18 @@ Every system built from this module must implement:
 8. **No algorithmic intervention** — no automatic physical intervention based solely on predictions.
 9. **Detection, not disruption** — telemetry interference is detected and reported; jamming is prohibited.
 10. **Honest state labelling** — LIVE / VERIFIED / CACHED / SIMULATED / UNAVAILABLE are never conflated; this training portal is SIMULATED and `external_actions_enabled=false`.
+
+## Texas DPS private-security citation
+
+Texas Department of Public Safety, Regulatory Services Division, Private
+Security Licensing — bounty hunter information:
+https://www.dps.texas.gov/section/private-security/bounty-hunter-information
+and Rule §35.121, Investigations Company License, in the Private Security
+statutes and rules (2024):
+https://www.dps.texas.gov/sites/default/files/documents/rsd/psb/docs/psStatutesAndRules2024.pdf
+
+Cited for educational reference in this simulated training module only.
+No operational activity, impersonation, unauthorized apprehension, or
+unlicensed private-investigator function is performed or enabled.
+external_actions_enabled=false; human review required.
+
